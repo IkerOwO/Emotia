@@ -1,16 +1,16 @@
 package com.iker.emotia.services;
 
-import com.iker.therapyhiabackend.dtos.authDtos.LoginRequest;
-import com.iker.therapyhiabackend.dtos.authDtos.LoginResponse;
-import com.iker.therapyhiabackend.dtos.authDtos.RegisterUserRequest;
-import com.iker.therapyhiabackend.entities.Role;
-import com.iker.therapyhiabackend.entities.User;
-import com.iker.therapyhiabackend.exceptions.PasswordsDontMatchException;
-import com.iker.therapyhiabackend.exceptions.UserAlreadyExistsException;
-import com.iker.therapyhiabackend.exceptions.UserDontExistsException;
-import com.iker.therapyhiabackend.repositories.AuthRespository;
-import com.iker.therapyhiabackend.security.JwtService;
-import com.iker.therapyhiabackend.security.SecurityUser;
+import com.iker.emotia.dtos.authDtos.LoginResponse;
+import com.iker.emotia.dtos.authDtos.RegisterUserRequest;
+import com.iker.emotia.dtos.authDtos.LoginRequest;
+import com.iker.emotia.entities.Role;
+import com.iker.emotia.entities.User;
+import com.iker.emotia.exceptions.PasswordsDontMatchException;
+import com.iker.emotia.exceptions.UserAlreadyExistsException;
+import com.iker.emotia.exceptions.UserDontExistsException;
+import com.iker.emotia.repositories.AuthRespository;
+import com.iker.emotia.security.JwtService;
+import com.iker.emotia.security.SecurityUser;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;

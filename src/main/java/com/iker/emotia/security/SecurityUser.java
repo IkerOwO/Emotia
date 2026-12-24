@@ -1,6 +1,6 @@
 package com.iker.emotia.security;
 
-import com.iker.therapyhiabackend.entities.User;
+import com.iker.emotia.entities.User;
 import org.jspecify.annotations.Nullable;
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;

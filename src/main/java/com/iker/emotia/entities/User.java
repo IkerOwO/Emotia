@@ -1,6 +1,5 @@
 package com.iker.emotia.entities;
 
-import com.iker.therapyhiabackend.entities.Convo;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
@@ -28,9 +27,6 @@ public class User {
     private Role role;
     private LocalDate account_created_at;
     private boolean is_active;
-
-    @ManyToMany(mappedBy = "users", fetch = FetchType.LAZY)
-    private Set<Convo> convos = new HashSet<>();
 
     public User() { }
 

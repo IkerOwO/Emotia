@@ -1,7 +1,7 @@
 package com.iker.emotia.config;
 
-import com.iker.therapyhiabackend.security.JwtAuthenticationFilter;
-import com.iker.therapyhiabackend.services.AuthService;
+import com.iker.emotia.security.JwtAuthenticationFilter;
+import com.iker.emotia.services.AuthService;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.security.authentication.dao.DaoAuthenticationProvider;

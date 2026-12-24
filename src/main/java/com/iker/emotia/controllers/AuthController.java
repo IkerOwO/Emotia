@@ -1,9 +1,9 @@
 package com.iker.emotia.controllers;
 
-import com.iker.therapyhiabackend.dtos.authDtos.LoginRequest;
-import com.iker.therapyhiabackend.dtos.authDtos.LoginResponse;
-import com.iker.therapyhiabackend.dtos.authDtos.RegisterUserRequest;
-import com.iker.therapyhiabackend.services.AuthService;
+import com.iker.emotia.dtos.authDtos.LoginRequest;
+import com.iker.emotia.dtos.authDtos.LoginResponse;
+import com.iker.emotia.dtos.authDtos.RegisterUserRequest;
+import com.iker.emotia.services.AuthService;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

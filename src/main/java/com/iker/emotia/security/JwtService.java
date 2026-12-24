@@ -1,6 +1,6 @@
 package com.iker.emotia.security;
 
-import com.iker.therapyhiabackend.entities.User;
+import com.iker.emotia.entities.User;
 import io.jsonwebtoken.Jwts;
 import org.springframework.stereotype.Service;
 
