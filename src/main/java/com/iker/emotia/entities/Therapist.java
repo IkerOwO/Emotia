@@ -6,6 +6,9 @@ import lombok.Setter;
 
 import java.time.LocalDate;
 
+/**
+ * Therapist entity
+ */
 @Getter
 @Setter
 @Entity
@@ -26,7 +29,8 @@ public class Therapist {
 
     public Therapist() { }
 
-    public Therapist(String name, String username, String email, String password, Role role, boolean is_account_active, LocalDate account_created_at) {
+    public Therapist(String name, String username, String email, String password, Role role,
+                     boolean is_account_active, LocalDate account_created_at) {
         this.name = name;
         this.username = username;
         this.email = email;
