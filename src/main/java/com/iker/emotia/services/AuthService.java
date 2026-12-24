@@ -66,7 +66,7 @@ public class AuthService implements UserDetailsService {
 
         return new LoginResponse(
                 jwtService.generateToken(user),
-                user.getId(),
+                user.getId_user(),
                 user.getUsername(),
                 user.getEmail(),
                 user.getRole().toString()
