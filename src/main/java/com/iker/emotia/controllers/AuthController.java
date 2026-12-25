@@ -9,6 +9,9 @@ import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
+/**
+ * REST Controller que se encarga del login / registro del usuario
+ */
 @RestController
 @RequestMapping("/auth")
 @CrossOrigin(origins = "*")
@@ -33,6 +36,12 @@ public class AuthController {
     @PutMapping("/{id}/cuentaActiva")
     public ResponseEntity<?> updateAccountActiva(@Valid @RequestBody boolean cuentaActiva, @PathVariable Long id) {
         service.updateAccountActiva(id, cuentaActiva);
+        return ResponseEntity.status(HttpStatus.OK).build();
+    }
+
+    @DeleteMapping("/{id}")
+    public ResponseEntity<?> deleteAccount(@PathVariable Long id) {
+        service.deleteAccount(id);
         return ResponseEntity.status(HttpStatus.OK).build();
     }
 }

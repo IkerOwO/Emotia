@@ -61,7 +61,7 @@ public class AuthService implements UserDetailsService {
                 .orElseThrow(() -> new UserDontExistsException("The user doesn't exists!"));
 
         if (!encoder.matches(request.getPassword(), user.getPassword())) {
-            throw new PasswordsDontMatchException("Login incorrect!");
+            throw new PasswordsDontMatchException("Incorrect Login!");
         }
 
         return new LoginResponse(
@@ -81,5 +81,14 @@ public class AuthService implements UserDetailsService {
             user.set_active(isActive);
             repository.save(user);
         }
+    }
+
+    @Transactional
+    public void deleteAccount(Long id) {
+        Optional<User> opUser = repository.findById(id);
+        opUser.ifPresentOrElse(
+                u -> repository.delete(u),
+                () -> System.out.println("User not found!")
+        );
     }
 }

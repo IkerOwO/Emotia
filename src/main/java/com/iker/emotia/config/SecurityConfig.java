@@ -30,7 +30,8 @@ public class SecurityConfig {
                         .sessionCreationPolicy(SessionCreationPolicy.STATELESS)
                 )
                 .authorizeHttpRequests(auth -> auth
-                        .requestMatchers("/auth/register", "/auth/login")
+                        .requestMatchers("/auth/register", "/auth/login",
+                                "/therapist/register", "/therapist/login")
                         .permitAll()
                         .anyRequest()
                         .authenticated()

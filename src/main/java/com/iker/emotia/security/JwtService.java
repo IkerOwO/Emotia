@@ -1,5 +1,6 @@
 package com.iker.emotia.security;
 
+import com.iker.emotia.entities.Therapist;
 import com.iker.emotia.entities.User;
 import io.jsonwebtoken.Jwts;
 import org.springframework.stereotype.Service;
@@ -17,6 +18,17 @@ public class JwtService {
         return Jwts.builder()
                 .subject(user.getUsername())
                 .claim("role", user.getRole().toString())
+                .issuedAt(now)
+                .expiration(new Date(now.getTime() + expiration))
+                .signWith(signingKey)
+                .compact();
+    }
+
+    public String generateTherapistToken(Therapist therapist) {
+        Date now = new Date();
+        return Jwts.builder()
+                .subject(therapist.getUsername())
+                .claim("role", therapist.getRole().toString())
                 .issuedAt(now)
                 .expiration(new Date(now.getTime() + expiration))
                 .signWith(signingKey)
