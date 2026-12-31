@@ -9,7 +9,7 @@ import java.util.Optional;
 public interface AuthRespository extends JpaRepository<User, Long> {
     Optional<User> findByEmail(String email);
 
-    Optional<User> findByUsuario(String username);
+    Optional<User> findByUsername(String username);
 
     @Query("SELECT u.role FROM User u WHERE u.email = ?1")
     Optional<String> getRoleByEmail(String email);

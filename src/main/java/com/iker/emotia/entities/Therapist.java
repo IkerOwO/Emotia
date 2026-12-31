@@ -31,10 +31,10 @@ public class Therapist {
     @OneToMany(mappedBy = "therapist", fetch = FetchType.LAZY)
     private List<Conversation> conversations;
 
-    @OneToOne(fetch = FetchType.LAZY)
-    @MapsId
-    @JoinColumn(name = "id_message")
-    private Message message;
+//    @OneToOne(fetch = FetchType.LAZY)
+//    @MapsId
+//    @JoinColumn(name = "id_message")
+//    private Message message;
 
     public Therapist() { }
 

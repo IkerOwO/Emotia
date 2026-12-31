@@ -32,7 +32,7 @@ public class UserServiceTest {
         User mockUser = new User("alice@gmail.com", "Alice", "Alice1224", Role.ROLE_USER,
                 LocalDate.now(), true);
 
-        when(authRespository.findByUsuario(mockUser.getUsername()))
+        when(authRespository.findByUsername(mockUser.getUsername()))
                 .thenReturn(Optional.of(mockUser));
 
         assertEquals(
