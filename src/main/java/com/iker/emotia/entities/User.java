@@ -5,6 +5,7 @@ import lombok.Getter;
 import lombok.Setter;
 
 import java.time.LocalDate;
+import java.util.List;
 
 /**
  * User entity
@@ -25,6 +26,14 @@ public class User {
     private Role role;
     private LocalDate account_created_at;
     private boolean is_active;
+
+    @OneToMany(mappedBy = "user", fetch = FetchType.LAZY)
+    private List<Conversation> conversations;
+
+    @OneToOne(fetch = FetchType.LAZY)
+    @MapsId
+    @JoinColumn(name = "id_message")
+    private Message message;
 
     public User() { }
 

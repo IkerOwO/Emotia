@@ -29,7 +29,7 @@ public class UserServiceTest {
 
     @Test
     public void shouldReturnUsernameWhenUserExists() {
-        User mockUser = new User("alice@gmail.com", "Alice", "Alice1224", Role.USER,
+        User mockUser = new User("alice@gmail.com", "Alice", "Alice1224", Role.ROLE_USER,
                 LocalDate.now(), true);
 
         when(authRespository.findByUsuario(mockUser.getUsername()))

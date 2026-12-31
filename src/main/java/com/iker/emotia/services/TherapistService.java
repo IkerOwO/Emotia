@@ -47,7 +47,7 @@ public class TherapistService {
         therapist.setName(request.getName());
         therapist.setEmail(request.getEmail());
         therapist.setPassword(passwordEncoder.encode(request.getPassword()));
-        therapist.setRole(Role.THERAPIST);
+        therapist.setRole(Role.ROLE_THERAPIST);
         therapist.set_account_active(true);
         therapist.setAccount_created_at(LocalDate.now());
         repository.save(therapist);

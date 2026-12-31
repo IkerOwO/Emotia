@@ -50,7 +50,7 @@ public class AuthService implements UserDetailsService {
         User user = new User();
         user.setUsername(request.getUsername());
         user.setPassword(encoder.encode(request.getPassword()));
-        user.setRole(Role.USER);
+        user.setRole(Role.ROLE_USER);
         user.set_active(true); // Valor por defecto al crear una cuenta de empleado
         user.setAccount_created_at(LocalDate.now());
         repository.save(user);

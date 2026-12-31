@@ -4,6 +4,6 @@ package com.iker.emotia.entities;
  * Roles enum
  */
 public enum Role {
-    THERAPIST,
-    USER
+    ROLE_THERAPIST,
+    ROLE_USER
 }
