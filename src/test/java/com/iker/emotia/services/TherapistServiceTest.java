@@ -29,7 +29,7 @@ public class TherapistServiceTest {
     @Test
     public void shouldReturnEmailWhenUserExists() {
         Therapist mockTherapist = new Therapist("Alice", "Alice_therapist", "alice@gmail.com",
-                "alice12354", Role.THERAPIST, true, LocalDate.now());
+                "alice12354", Role.ROLE_THERAPIST, true, LocalDate.now());
         mockTherapist.setId_therapist(1L);
 
         when(repository.findById(1L))
